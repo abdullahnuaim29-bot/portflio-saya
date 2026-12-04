@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050510">
+  <title>Abdullah Nu'aim | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Latar bintang -->
+  <canvas id="bintang"></canvas>
+
+  <!-- ========== MENU ========== -->
+  <nav class="menu">
+    <a href="#home" class="aktif">Home</a>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+    <span class="garis"></span>
+    <button id="bunyi" class="bunyi" title="Bunyi on/off" aria-label="Bunyi">🔊</button>
+  </nav>
+
+  <!-- ========== HOME ========== -->
+  <section id="home" class="hero">
+    <div class="hero-teks">
+      <h1>
+        <span class="gradien">Welcome to</span><br>
+        My Portfolio
+      </h1>
+      <p class="menaip"><span id="menaip"></span><span class="kursor">|</span></p>
+
+      <p class="perihal">
+        Hai! Saya Abdullah Nu'aim, pelajar politeknik yang sedang belajar coding hahahaha semoga puan suka dengan portfolio saya
+      </p>
+
+      <!-- BUTANG -->
+      <div class="butang-baris">
+        <button class="btn utama" id="butang" onclick="tunjukMesej()">Klik Untuk Salam →</button>
+        <a href="#contact" class="btn kedua">Hubungi Saya ➤</a>
+      </div>
+      <p id="mesej"></p>
+    </div>
+
+    <!-- KAD ID BERGANTUNG -->
+    <div class="hero-kad">
+      <div class="gantung" id="gantung">
+        <div class="tali"><span>Abdullah Nu'aim</span></div>
+        <div class="klip"></div>
+        <div class="kad-id" id="kadId">
+          <div class="kad-atas">
+            <span class="tag">JUNIOR</span>
+            <span class="sekolah">DIPLOMA<br>TEKNOLOGI<br>MAKLUMAT</span>
+          </div>
+          <div class="kad-tajuk">PELAJAR</div>
+          <div class="kad-foto">
+            <!-- FOTO ANDA: foto.jpg -->
+            <img src="foto.jpg" alt="Foto Abdullah Nu'aim">
+          </div>
+          <div class="kad-nama">ABDULLAH NU'AIM</div>
+          <div class="kad-bawah">
+            <b>PORTFOLIO</b>
+            <small>Pelajar Terbaik hahahah <br>Aamin</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="bahagian">
+    <h2>About <span class="gradien">Me</span></h2>
+    <p class="subtajuk">Sedikit tentang saya dan kemahiran saya</p>
+
+    <div class="kemahiran">
+      <div class="kotak"><span class="ikon">💻</span><h4>HTML &amp; CSS</h4><p>Membina dan menghias laman web.</p></div>
+      <div class="kotak"><span class="ikon">🍔</span><h4>Makan banyak</h4><p>Kemahiran paling mantap.</p></div>
+      <div class="kotak"><span class="ikon">😴</span><h4>Tido</h4><p>Boleh tidur di mana-mana.</p></div>
+      <div class="kotak"><span class="ikon">💬</span><h4>Padu Main Game</h4><p>Meh By 1.</p></div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section id="portfolio" class="bahagian">
+    <h2>My <span class="gradien">Portfolio</span></h2>
+    <p class="subtajuk">Projek yang pernah saya buat</p>
+
+    <div class="projek">
+      <div class="kotak"><span class="ikon">🌐</span><h4>Profil Diri</h4><p>Laman profil pertama saya menggunakan HTML, CSS dan JavaScript.</p></div>
+      <div class="kotak"><span class="ikon">🚀</span><h4>Projek Seterusnya</h4><p>Tukar teks ini dengan projek anda.</p></div>
+      <div class="kotak"><span class="ikon">⭐</span><h4>Akan Datang</h4><p>Tukar teks ini dengan projek anda.</p></div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="bahagian">
+    <h2>Contact <span class="gradien">Me</span></h2>
+    <p class="subtajuk">Jom berhubung dengan saya</p>
+    <!-- TUKAR emel anda di bawah -->
+    <a class="btn utama besar" href="mailto:emel@anda.com">✉ Hantar Emel</a>
+  </section>
+
+  <footer>© 2026 Abdullah Nu'aim</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
